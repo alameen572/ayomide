@@ -1,0 +1,19 @@
+
+div{
+    background-color: green;
+    display: flex;
+}
+nav{
+    display:flex;
+    
+}
+#list-item li{
+    color: brown;
+    text-decoration: none;
+}
+body{
+    text-align: center;
+}
+
+
+
